@@ -1,6 +1,3 @@
-## Hi there 👋
-
-<!--
 I am a MCBE (Minecraft Bedrock Edition) developer who codes absolutely everything in JS!
 
 ### My work/projects!
@@ -9,4 +6,3 @@ I am a MCBE (Minecraft Bedrock Edition) developer who codes absolutely everythin
 - **Puggy Realm-** My MCBE Realm, a mixture of many different types of servers including an SMP and a SkyGen!
 
 In progress... I am tired as of me writing this
--->
